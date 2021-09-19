@@ -1,0 +1,14 @@
+= Laufzeitsicht
+
+Die Daten die das System während der Laufzeit über die Benutzereingaben bekommt werden den zuständigen Controllern übergeben. Die Controller geben die Daten an die Services weiter, worin sie verarbeitet werden und teilweise neu an die Controller zurückgegeben werden und teilweise in der Datenbank über die Repositories gespeichert werden.
+
+Im folgenden werden ein paar Abläufe der Funktionen erklärt:
+
+==== Gruppen erstellen
+* Die Studenten geben für einen ausgewählten Termin einen Gruppennamen sowie die GitHub-Benutzernamen der Gruppenmitglieder an. Diese Informationen werden dann vom Controller in den Service und ins Repository gegeben damit der Name und die Mitglieder der Gruppe gespeichert werden. Außerdem wird der Termin als belegt markiert. Nun sieht man auf der Seite welche Gruppe mit welchen Mitgliedern an diesem Termin angemeldet sind.
+
+==== Gruppen beitreten
+* Studenten können nachträglich einer Gruppe beitreten wenn diese noch nicht voll ist. Dabei wird der angemeldete Benutzer genommen und der GitHub-Benutzername für diesen zu den Mitgliedern hinzugefügt. Der Name wird im Controller ermittelt und dann über den Service ans Repository zum speichern in der Datenbank geleitet.
+
+==== Übungen und Termine erstellen
+* Als Organisator kann man Übungen erstellen. Die ganzen Randdaten werden wie immer in die Datenbank geleitet. Wenn man eine neue Übung erstellt lädt unser System das Termintemplate von der vorherigen Übung. Diese neuen Termine werden mit Hilfe von einer Methode im zugehörigen Service erstellt und die passenden Zeiten errechnet. Trotzdem kann der Organisator Termine löschen oder hinzufügen, welches auf dem gleichen Weg aus der Datenbank entfernt oder hinzugefügt wird.

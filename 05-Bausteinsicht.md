@@ -1,6 +1,6 @@
 # Bausteinsicht
 ## Persistence
-![](persistence.aggregate.svg)
+[[/images/uml/persistence.aggregate.svg]]
 ## Logic
 ### Util
 [[/images/uml/util.svg]]

@@ -1,0 +1,53 @@
+[[section-glossary]]
+= Glossar
+
+[cols="e,2e" options="header"]
+|===
+|Begriff |Definition
+
+|Benutzer
+|Benutzer sind die Nutzer des Programmes.
+
+|Benutzertyp
+|Der BenutzerTyp ist die Rolle die einem Benutzer zugeordnet werden muss. Es existieren drei BenutzerTypen: Organisator, Tutor und Student.
+
+|Organisator
+|Der Organisator ist ein Benutzer, welcher das System verwalten kann. Er kann Übungen sowie Termine und Gruppen erstellen und diese editieren/löschen. Außerdem kann er die Verteilung der Tutoren und Studenten auf die Gruppen anpassen.
+
+|Tutor
+|Der Tutor ist ein Benutzer, welcher die Gruppen in einer Übung betreut. Er wählt Zeitslots an denen er verfügbar ist und wird vom System zu passenden Terminen zugeordnet.
+
+|Student
+|Der Student ist der zentrale Endnutzer, welcher sich für Termine verschiedener Übungen anmelden kann.
+
+|Übung
+|Eine Übung wird vom Organisator erstellt und enthält die Randdaten einer Veranstaltung. Zu diesen gehört der Anmeldezeitraum, der Übungszeitraum sowie der Anmeldetyp und die Gruppengröße.
+
+|Anmeldezeitraum
+|Der Anmeldezeitraum ist das Zeitintervall, indem es dem Studenten möglich ist, sich für einen Termin der Übung anzumelden.
+
+|Übungszeitraum
+|Der Übungszeitraum ist das Zeitintervall, indem die Termine der Übung stattfinden.
+
+|Anmeldetyp
+|Es gibt zwei verschiedene Anmeldetypen. Beim erstellen einer Übung gibt der Organisator an ob es sich um eine Gruppenanmeldung oder eine Individualanmeldung handelt.
+
+|Gruppenanmeldung
+|Bei einer Gruppenanmeldung kann ein Student für einen Termin eine Gruppe erstellen, den Gruppennamen wählen und die Teilnehmer direkt über ihre GitHub-Namen hinzufügen.
+
+|Individualanmeldung
+|Bei einer Individualanmeldung kann ein Student einzeln einem Termin beitreten.
+
+|Gruppengröße
+|Die Gruppengröße ist die vom Organisator für eine Übung festgelegte Maximalanzahl von Studenten in einer Gruppe bzw. in einem Termin.
+
+|Termin
+|Ein Termin ist ein Zeitpunkt, für welchen sich die Studenten anmelden, um an der Übung teilzunehmen. Zu jedem belegten Termin wird ein Tutor zugeordnet, welcher die Studenten (bzw. den Student) betreuen.
+
+|===
+
+
+
+
+
+

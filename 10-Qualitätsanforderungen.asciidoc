@@ -1,0 +1,14 @@
+[[section-quality-scenarios]]
+= Qualitätsanforderungen
+
+=== Benutzerfreundlichkeit
+* Um eine gute benutzerfreundliche Website zu gewährleisten, haben wir bei der Erstellung der HTML-Seiten Bootstrap verwendet, um eine schöne und übersichtliche Darstellung zu bekommen.
+
+=== Sicherheit
+* Durch Spring Security OAuth2 haben wir die Sicherheit in unserem System gewährleistet und somit auf eine eigene Implementierung verzichtet.
+
+=== Kompatibilität
+* Bei der Implementierung wurde darauf geachtet, dass unser Projekt möglichst auf allen Betriebssystemen, sowie mit jedem modernen Browser funktioniert. 
+
+=== Leistungsfähigkeit
+* Durch die Wahl einer schnellen Datenbank und unserer Implementierung haben wir ein Programm mit guter Leistungsfähigkeit.

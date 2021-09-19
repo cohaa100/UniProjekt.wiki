@@ -1,0 +1,35 @@
+[[section-technical-risks]]
+= Risiken
+
+=== Ungewollt in einer Gruppe
+* In unserem System kann ein Student beim erstellen einer Gruppe die Gruppenmitglieder einfach per Namen hinzufügen. Somit könnten Studenten zu einer Gruppe hinzugefügt werden, obwohl sie dies gar nicht wollen. Es ist zwar möglich eine Gruppe wieder zu verlassen, aber wenn man z.B. zu spät(nach Ablauf des Anmeldezeitraums) erst bemerkt, dass man gar nicht in der gewünschten Gruppe ist, weil man einfach ohne zu Fragen hinzugefügt wurde kann das zu einem Problem führen und so muss der Organisator die Personen nachträglich umsortieren.
+
+=== Keine anonyme Teilnahme
+* Jeder Benutzer in der GitHub-Organisation kann einsehen, welche Mitglieder in welcher Gruppe sind und zu welchem Termin sie sich angemeldet haben.
+
+=== Sofortiges Löschen
+* Als Organisator hat man die Möglichkeit einen Termin oder eine ganze Übung zu löschen. Unser System warnt nicht nochmal vor wenn man auf den Löschen-Knopf drückt, weswegen man mit dieser Funktion sehr vorsichtig sein sollte.
+
+=== Fremdsysteme
+* Da wir für manche Funktionen wie z.B. den Login GitHub verwenden, würde bei einem Problem seitens GitHub auch unser System betroffen sein. Selbiges wäre der Fall wenn es Sicherheitslücken in OAuth2 gibt.
+
+
+= Technische Schulden
+
+=== Planung 
+* Wir haben zu Beginn des Praktikums zu wenig Zeit in die Planung investiert und dementsprechend den Fokus unseres Projekts nicht richtig gesetzt. 
+
+=== Schichtenarchitektur
+* Durch die Schichtenarchitektur haben wir viel Zeit mit Refactoring verloren, da sich eine Änderung auf einer unteren Schicht meist durch alle Schichten gezogen hat. Wir hätten stattdessen besser die Onion-Architektur verwenden sollen, weil durch die Dependency Inversion die umliegenden Schichten dort nicht so stark beeinträchtigt werden. 
+
+=== Falsche Strukturierung(erste Woche)
+* Aufgrund der fehlerhaften Planung wie in Punkt 1 beschrieben haben wir die gesamte erste Woche verschenkt, weil wir unser Projekt erst ohne Beachtung von Domain Driven Design strukturiert haben. Außerdem haben wir versucht unser Programm auf Grundlage der Datenbank zu entwickeln, was dazu geführt hat, dass unsere Programmstruktur dadurch bestimmt wurde. Als wir auf diese unvorteilhafte Vorgehensweise hingewiesen wurden hatten wir leider schon zu viel Zeit in das alte Projekt investiert.
+
+=== Prinzipien vernachlässigt
+* Da wir wie im vorherigen Punkt beschrieben zu Beginn sehr viel Zeit verloren haben, haben wir uns zu viel Zeitdruck gemacht, was dafür gesorgt hat dass wir schnell funktionierenden Produktivcode haben wollten und dabei leider weniger auf die Codequalität und Wartbarkeit geachtet haben.
+
+=== Mob-Programming
+* Mob hat unsere Entwicklung eher negativ beeinflusst. Wir sind der Meinung dass es besser gewesen wäre, wenn wir nicht immer alle nur an einer Stelle gearbeitet hätten, da dies nicht für viel mehr Effizienz gesorgt hat. Wenn man eine andere Aufteilung gehabt hätte und z.B. Pair-Programming gemacht hätte, würde man nicht zu viert am selben Problem festsitzen und würde so trotzdem noch weiterhin produktiv an einer anderen Stelle weiterarbeiten können.
+
+=== Kein TDD verwendet
+* Im Nachhinein gesehen hätten wir besser nach Test Driven Development gearbeitet. Wir haben uns gegen das arbeiten nach TDD entschieden, weil wir aufgrund unseres Zeitdrucks dachten, dass das testgetriebene Vorgehen zu viel Zeit in Anspruch nehmen wird. Uns sind einige Bugs in der Endphase der Entwicklung dazwischen gekommen, was sicherlich unter TDD hätte vermieden werden können. Das Debuggen hat im Endeffekt länger gedauert als hätten wir immer einen Test parat gehabt, weswegen wir bereuen nicht testgetrieben entwickelt zu haben.
