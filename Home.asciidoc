@@ -1,7 +1,4 @@
-= Status der Entwicklung
-
-Aufgrund der in link:https://github.com/hhu-propra2/anmeldung-zum-praktikum-propraganda/wiki/11-Risiken-und-technische-Schulden[Kapitel 11] 
-beschriebenen Gründe ist das Projekt nicht ganz fertig und einige Sachen sind noch zu optimieren. Zum Beispiel ist unser System nicht komplett getestet.
+= Projekt mit @nino-salih @Cskorpion @balam-101
 
 = Starten des Systems
 
